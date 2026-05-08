@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saint Coffee - Cafeteria Premium</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Abhaya+Libre:wght@400;700&family=Didact+Gothic&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER / NAVEGAÇÃO -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">Saint Coffee</div>
+            <nav class="nav">
+                <a href="#inicio" class="nav-link">Início</a>
+                <a href="#sobre" class="nav-link">A Casa</a>
+                <a href="#cardapio" class="nav-link">Seleção de Cafés</a>
+                <a href="#contato" class="nav-link">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Venha conhecer</h1>
+                <p>No coração da cidade, o Saint Coffee transforma cada pausa em uma experiência sofisticada e acolhedora. Com cafés selecionados e um ambiente elegante, a cafeteria une tradição e modernidade em cada detalhe. Um espaço perfeito para encontros, trabalho ou simplesmente apreciar um bom café.</p>
+                <button class="btn btn-primary">Conheça o Cardápio</button>
+            </div>
+            <div class="hero-image">
+                <img src="https://www.figma.com/api/mcp/asset/67aaf561-08af-454d-a74f-b8cae2fcd5bc" alt="Café espresso com latte art">
+            </div>
+        </div>
+    </section>
+
+    <!-- QUOTE SECTION -->
+    <section class="quote-section">
+        <div class="container">
+            <blockquote>
+                <p>"O café é a arte de transformar o tempo em prazer."</p>
+                <footer>--Lucien Delacroix</footer>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- ABOUT / RITUAL SECTION -->
+    <section id="sobre" class="ritual-section">
+        <div class="container ritual-content">
+            <div class="ritual-image">
+                <img src="https://www.figma.com/api/mcp/asset/f0d483fd-0cac-402f-bec7-32689d6aed4e" alt="Ritual do Café">
+            </div>
+            <div class="ritual-text">
+                <h2>O Ritual Sagrado do seu Café</h2>
+                <p>Na Saint Coffee, acreditamos que o café é muito mais do que uma dose de cafeína; é um momento de pausa e conexão. Selecionamos grãos especiais de origens únicas, torrados artesanalmente para extrair notas sensoriais que transformam sua manhã em um verdadeiro ritual de prazer.</p>
+                <p>Sinta o aroma que invade o ambiente e descubra sabores que você nunca imaginou encontrar em uma xícara. Deixe o mundo lá fora por alguns minutos e venha viver a experiência completa em nosso espaço aconchegante, feito especialmente para os amantes do grão perfeito.</p>
+                <button class="btn btn-secondary">Conheça nosso menu</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contato" class="contact-section">
+        <div class="container contact-content">
+            <div class="contact-info">
+                <h2>Fale com nossos Baristas</h2>
+                
+                <div class="info-block">
+                    <h3>Horario</h3>
+                    <p>Segunda a Sábado: 08:00 às 20:00<br>Domingos e Feriados: 09:00 às 18:00</p>
+                </div>
+
+                <div class="info-block">
+                    <h3>Endereço</h3>
+                    <p>Rua dos Grãos, 123<br>Bairro Jardim Aroma<br>Cafelândia - SP | CEP: 01234-567</p>
+                </div>
+
+                <div class="info-block">
+                    <h3>Contatos</h3>
+                    <p>(11) 98765-4321 (WhatsApp)</p>
+                </div>
+
+                <div class="info-block">
+                    <h3>Instagram</h3>
+                    <p>@saintcoffee_oficial</p>
+                </div>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn btn-submit">ENVIAR</button>
+                    <button type="reset" class="btn btn-reset">CANCELAR</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>Todos os direitos reservados <strong>André Luiz</strong> 2026</p>
+        </div>
+    </footer>
+</body>
+</html>
